@@ -1,0 +1,5 @@
+# To be able to have a clear and structured repository:
+#   1. Make small and simple commits.
+#   2. Write clear and instructive commit messages.
+#   3. Use git status -s for a clean and organized file, and git diff --staged to double-check what is going into your next commit.
+#   4. Stash your work cleanly and neatly.
